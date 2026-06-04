@@ -1,0 +1,261 @@
+﻿open_point_id,project_id,category,description,owner,priority,status,created_at,due_date,closed_at
+OP-00001,PRJ-0030,Training,Validate budget change impact,Action Owner 11,P2,In Progress,2026-02-09,2026-05-14,
+OP-00002,PRJ-0089,Go-Live,Clean sample data for SIT scenario,Action Owner 07,P2,In Progress,2026-05-22,2026-04-21,
+OP-00003,PRJ-0054,Vendor,Update project weekly status evidence,Action Owner 23,P4,In Progress,2026-04-06,2026-05-15,
+OP-00004,PRJ-0060,Interface,Confirm go-live readiness checklist,Action Owner 22,P4,In Progress,2026-04-16,2026-05-17,
+OP-00005,PRJ-0026,UAT,Update project weekly status evidence,Action Owner 03,P4,Open,2026-05-06,2026-05-16,
+OP-00006,PRJ-0065,Training,Update project weekly status evidence,Action Owner 09,P3,In Progress,2026-05-18,2026-05-22,
+OP-00007,PRJ-0071,Vendor,Clarify requirement scope and acceptance criteria,Action Owner 04,P2,Open,2026-02-21,2026-05-31,
+OP-00008,PRJ-0055,Training,Prepare infrastructure readiness checklist,Action Owner 14,P3,Open,2026-04-19,2026-05-26,
+OP-00009,PRJ-0038,Requirement,Confirm interface mapping and test window,Action Owner 21,P4,In Progress,2026-05-27,2026-05-14,
+OP-00010,PRJ-0008,Data,Prepare infrastructure readiness checklist,Action Owner 24,P4,In Progress,2026-02-03,2026-06-01,
+OP-00011,PRJ-0073,Data,Resolve ownership gap for cross-team task,Action Owner 18,P3,In Progress,2026-02-03,2026-05-13,
+OP-00012,PRJ-0019,Security,Prepare infrastructure readiness checklist,Action Owner 24,P3,Open,2026-05-31,2026-05-22,
+OP-00013,PRJ-0054,Infra,Confirm go-live readiness checklist,Action Owner 21,P3,Open,2026-03-31,2026-05-16,
+OP-00014,PRJ-0041,Infra,Clean sample data for SIT scenario,Action Owner 11,P2,Open,2026-05-14,2026-05-28,
+OP-00015,PRJ-0053,UAT,Confirm go-live readiness checklist,Action Owner 24,P3,In Progress,2026-01-26,2026-05-17,
+OP-00016,PRJ-0006,Data,Complete UAT defect retest and sign-off,Action Owner 06,P2,Open,2026-04-01,2026-04-22,
+OP-00017,PRJ-0041,Security,Confirm go-live readiness checklist,Action Owner 08,P3,In Progress,2026-06-02,2026-04-24,
+OP-00018,PRJ-0015,Budget,Update project weekly status evidence,Action Owner 18,P3,In Progress,2026-02-28,2026-04-26,
+OP-00019,PRJ-0030,Training,Update project weekly status evidence,Action Owner 12,P3,In Progress,2026-03-21,2026-05-29,
+OP-00020,PRJ-0040,Infra,Close security review comments,Action Owner 17,P4,Open,2026-02-22,2026-05-22,
+OP-00021,PRJ-0014,Requirement,Clean sample data for SIT scenario,Action Owner 05,P3,In Progress,2026-02-23,2026-05-29,
+OP-00022,PRJ-0052,Requirement,Validate budget change impact,Action Owner 09,P3,In Progress,2026-05-11,2026-04-21,
+OP-00023,PRJ-0002,Training,Clarify requirement scope and acceptance criteria,Action Owner 03,P3,Open,2026-03-21,2026-04-20,
+OP-00024,PRJ-0030,Security,Validate budget change impact,Action Owner 15,P3,In Progress,2026-02-02,2026-04-23,
+OP-00025,PRJ-0061,Security,Confirm interface mapping and test window,Action Owner 06,P3,Open,2026-05-01,2026-04-30,
+OP-00026,PRJ-0005,Data,Resolve ownership gap for cross-team task,Action Owner 24,P4,In Progress,2026-02-26,2026-06-02,
+OP-00027,PRJ-0033,Interface,Clarify requirement scope and acceptance criteria,Action Owner 22,P2,Open,2026-05-02,2026-05-17,
+OP-00028,PRJ-0034,Go-Live,Resolve ownership gap for cross-team task,Action Owner 23,P1,In Progress,2026-01-29,2026-06-01,
+OP-00029,PRJ-0025,Requirement,Prepare infrastructure readiness checklist,Action Owner 17,P3,Open,2026-03-28,2026-04-30,
+OP-00030,PRJ-0073,Vendor,Complete UAT defect retest and sign-off,Action Owner 05,P3,In Progress,2026-03-25,2026-04-21,
+OP-00031,PRJ-0038,Budget,Prepare key user training material,Action Owner 16,P1,Open,2026-03-22,2026-04-27,
+OP-00032,PRJ-0025,Budget,Prepare infrastructure readiness checklist,Action Owner 10,P3,In Progress,2026-04-23,2026-05-14,
+OP-00033,PRJ-0076,Infra,Clean sample data for SIT scenario,Action Owner 02,P2,In Progress,2026-03-13,2026-05-20,
+OP-00034,PRJ-0055,Security,Resolve ownership gap for cross-team task,Action Owner 03,P2,Open,2026-05-11,2026-05-18,
+OP-00035,PRJ-0029,Budget,Resolve ownership gap for cross-team task,Action Owner 20,P4,In Progress,2026-04-29,2026-05-31,
+OP-00036,PRJ-0021,Data,Follow up vendor delivery dependency,Action Owner 11,P1,Open,2026-02-12,2026-03-01,
+OP-00037,PRJ-0031,Data,Follow up vendor delivery dependency,Action Owner 23,P1,Open,2026-01-28,2026-02-15,
+OP-00038,PRJ-0053,Data,Prepare key user training material,Action Owner 21,P1,In Progress,2026-05-06,2026-05-26,
+OP-00039,PRJ-0045,Interface,Update project weekly status evidence,Action Owner 16,P1,In Progress,2026-04-13,2026-05-04,
+OP-00040,PRJ-0047,Infra,Clarify requirement scope and acceptance criteria,Action Owner 09,P1,Open,2026-03-18,2026-04-15,
+OP-00041,PRJ-0009,Data,Prepare key user training material,Action Owner 21,P1,Open,2026-04-10,2026-04-24,
+OP-00042,PRJ-0038,Data,Prepare infrastructure readiness checklist,Action Owner 24,P1,In Progress,2026-03-31,2026-05-23,
+OP-00043,PRJ-0090,Training,Clarify requirement scope and acceptance criteria,Action Owner 03,P1,Open,2026-03-09,2026-03-22,
+OP-00044,PRJ-0025,Infra,Clarify requirement scope and acceptance criteria,Action Owner 07,P1,Open,2026-01-26,2026-02-26,
+OP-00045,PRJ-0070,Data,Clarify requirement scope and acceptance criteria,Action Owner 01,P1,In Progress,2026-05-21,2026-06-18,
+OP-00046,PRJ-0057,Requirement,Prepare key user training material,Action Owner 23,P1,In Progress,2026-01-28,2026-02-03,
+OP-00047,PRJ-0037,Vendor,Confirm go-live readiness checklist,Action Owner 17,P1,Open,2026-03-11,2026-03-22,
+OP-00048,PRJ-0057,Data,Confirm go-live readiness checklist,Action Owner 08,P1,In Progress,2026-04-25,2026-05-17,
+OP-00049,PRJ-0086,Interface,Validate budget change impact,Action Owner 13,P1,Open,2026-04-11,2026-05-29,
+OP-00050,PRJ-0061,Data,Validate budget change impact,Action Owner 21,P1,Open,2026-05-26,2026-06-03,
+OP-00051,PRJ-0005,UAT,Clarify requirement scope and acceptance criteria,Action Owner 03,P1,In Progress,2026-02-18,2026-03-28,
+OP-00052,PRJ-0081,Go-Live,Prepare infrastructure readiness checklist,Action Owner 23,P1,Open,2026-02-02,2026-02-18,
+OP-00053,PRJ-0051,Training,Close security review comments,Action Owner 13,P1,In Progress,2026-02-13,2026-03-09,
+OP-00054,PRJ-0072,Budget,Follow up vendor delivery dependency,Action Owner 03,P1,Open,2026-02-14,2026-03-23,
+OP-00055,PRJ-0082,Data,Follow up vendor delivery dependency,Action Owner 12,P2,In Progress,2026-05-06,2026-06-29,
+OP-00056,PRJ-0076,Go-Live,Complete UAT defect retest and sign-off,Action Owner 08,P2,Open,2026-05-15,2026-05-31,
+OP-00057,PRJ-0038,Budget,Close security review comments,Action Owner 12,P2,Open,2026-02-15,2026-03-09,
+OP-00058,PRJ-0055,Interface,Prepare infrastructure readiness checklist,Action Owner 03,P2,In Progress,2026-02-17,2026-02-22,
+OP-00059,PRJ-0052,Requirement,Confirm interface mapping and test window,Action Owner 12,P2,Open,2026-05-15,2026-06-17,
+OP-00060,PRJ-0048,Training,Follow up vendor delivery dependency,Action Owner 19,P2,Open,2026-04-18,2026-05-17,
+OP-00061,PRJ-0038,UAT,Clean sample data for SIT scenario,Action Owner 05,P2,In Progress,2026-03-09,2026-04-26,
+OP-00062,PRJ-0033,Security,Complete UAT defect retest and sign-off,Action Owner 08,P2,Open,2026-03-08,2026-04-09,
+OP-00063,PRJ-0021,Security,Confirm go-live readiness checklist,Action Owner 13,P2,In Progress,2026-03-16,2026-04-19,
+OP-00064,PRJ-0013,UAT,Close security review comments,Action Owner 20,P2,Open,2026-05-17,2026-06-12,
+OP-00065,PRJ-0075,UAT,Update project weekly status evidence,Action Owner 23,P2,In Progress,2026-05-27,2026-06-21,
+OP-00066,PRJ-0088,Security,Confirm interface mapping and test window,Action Owner 19,P2,In Progress,2026-03-28,2026-04-22,
+OP-00067,PRJ-0075,Vendor,Clean sample data for SIT scenario,Action Owner 10,P2,In Progress,2026-03-12,2026-04-29,
+OP-00068,PRJ-0036,UAT,Resolve ownership gap for cross-team task,Action Owner 05,P2,Open,2026-05-09,2026-06-26,
+OP-00069,PRJ-0051,Training,Prepare key user training material,Action Owner 23,P2,In Progress,2026-05-01,2026-05-10,
+OP-00070,PRJ-0034,Interface,Follow up vendor delivery dependency,Action Owner 22,P2,Open,2026-02-03,2026-03-30,
+OP-00071,PRJ-0043,Security,Validate budget change impact,Action Owner 04,P2,In Progress,2026-03-08,2026-04-23,
+OP-00072,PRJ-0006,Data,Close security review comments,Action Owner 13,P2,Open,2026-02-19,2026-03-12,
+OP-00073,PRJ-0045,UAT,Validate budget change impact,Action Owner 03,P2,Open,2026-06-02,2026-06-16,
+OP-00074,PRJ-0060,Training,Clean sample data for SIT scenario,Action Owner 12,P2,Open,2026-03-02,2026-03-29,
+OP-00075,PRJ-0038,UAT,Clarify requirement scope and acceptance criteria,Action Owner 23,P2,Open,2026-02-18,2026-03-23,
+OP-00076,PRJ-0059,Vendor,Prepare key user training material,Action Owner 06,P2,Open,2026-01-30,2026-02-25,
+OP-00077,PRJ-0082,Infra,Prepare infrastructure readiness checklist,Action Owner 21,P2,In Progress,2026-04-19,2026-05-29,
+OP-00078,PRJ-0004,Go-Live,Validate budget change impact,Action Owner 13,P2,In Progress,2026-05-06,2026-05-12,
+OP-00079,PRJ-0003,Go-Live,Confirm interface mapping and test window,Action Owner 18,P2,Open,2026-03-20,2026-04-07,
+OP-00080,PRJ-0052,Training,Resolve ownership gap for cross-team task,Action Owner 11,P2,In Progress,2026-04-28,2026-05-23,
+OP-00081,PRJ-0024,Go-Live,Prepare infrastructure readiness checklist,Action Owner 22,P2,In Progress,2026-05-05,2026-06-16,
+OP-00082,PRJ-0015,Interface,Prepare infrastructure readiness checklist,Action Owner 12,P2,In Progress,2026-02-15,2026-04-04,
+OP-00083,PRJ-0073,Infra,Clean sample data for SIT scenario,Action Owner 21,P2,In Progress,2026-05-04,2026-06-04,
+OP-00084,PRJ-0089,Go-Live,Clarify requirement scope and acceptance criteria,Action Owner 12,P2,In Progress,2026-03-08,2026-04-13,
+OP-00085,PRJ-0005,Budget,Resolve ownership gap for cross-team task,Action Owner 16,P2,In Progress,2026-05-29,2026-06-11,
+OP-00086,PRJ-0012,Vendor,Complete UAT defect retest and sign-off,Action Owner 02,P3,Open,2026-05-18,2026-06-23,
+OP-00087,PRJ-0052,Go-Live,Update project weekly status evidence,Action Owner 16,P3,Open,2026-03-23,2026-05-01,
+OP-00088,PRJ-0022,Security,Prepare key user training material,Action Owner 02,P3,Open,2026-02-22,2026-04-04,
+OP-00089,PRJ-0047,Vendor,Complete UAT defect retest and sign-off,Action Owner 02,P4,Open,2026-03-21,2026-04-22,
+OP-00090,PRJ-0029,Vendor,Follow up vendor delivery dependency,Action Owner 24,P1,Closed,2026-04-02,2026-04-29,2026-04-25
+OP-00091,PRJ-0015,Requirement,Confirm go-live readiness checklist,Action Owner 12,P3,Resolved,2026-05-14,2026-05-29,2026-05-28
+OP-00092,PRJ-0081,UAT,Prepare key user training material,Action Owner 22,P2,Closed,2026-03-09,2026-04-03,2026-04-14
+OP-00093,PRJ-0049,Infra,Update project weekly status evidence,Action Owner 05,P4,Resolved,2026-02-28,2026-04-22,2026-04-23
+OP-00094,PRJ-0053,Budget,Clean sample data for SIT scenario,Action Owner 05,P2,In Progress,2026-03-03,2026-04-22,
+OP-00095,PRJ-0070,Interface,Validate budget change impact,Action Owner 17,P3,In Progress,2026-05-11,2026-06-09,
+OP-00096,PRJ-0003,Interface,Update project weekly status evidence,Action Owner 15,P2,Closed,2026-04-29,2026-06-02,2026-05-26
+OP-00097,PRJ-0045,Budget,Follow up vendor delivery dependency,Action Owner 16,P2,In Progress,2026-02-10,2026-04-06,
+OP-00098,PRJ-0070,Go-Live,Clean sample data for SIT scenario,Action Owner 11,P3,In Progress,2026-04-17,2026-05-10,
+OP-00099,PRJ-0025,Interface,Prepare infrastructure readiness checklist,Action Owner 15,P4,Resolved,2026-02-05,2026-02-16,2026-02-09
+OP-00100,PRJ-0076,Infra,Resolve ownership gap for cross-team task,Action Owner 10,P3,Open,2026-01-25,2026-02-26,
+OP-00101,PRJ-0082,Infra,Clarify requirement scope and acceptance criteria,Action Owner 13,P2,Resolved,2026-04-05,2026-04-15,2026-04-19
+OP-00102,PRJ-0013,Vendor,Clean sample data for SIT scenario,Action Owner 03,P3,Resolved,2026-03-25,2026-04-26,2026-04-19
+OP-00103,PRJ-0068,Security,Confirm interface mapping and test window,Action Owner 14,P1,Resolved,2026-03-23,2026-04-30,2026-05-15
+OP-00104,PRJ-0068,Interface,Confirm interface mapping and test window,Action Owner 11,P1,Open,2026-05-27,2026-06-05,
+OP-00105,PRJ-0053,Infra,Resolve ownership gap for cross-team task,Action Owner 22,P4,In Progress,2026-04-11,2026-04-24,
+OP-00106,PRJ-0074,Infra,Clean sample data for SIT scenario,Action Owner 12,P3,In Progress,2026-02-11,2026-03-21,
+OP-00107,PRJ-0075,Interface,Confirm interface mapping and test window,Action Owner 05,P3,Resolved,2026-03-04,2026-04-04,2026-04-03
+OP-00108,PRJ-0064,Vendor,Complete UAT defect retest and sign-off,Action Owner 21,P2,Closed,2026-05-03,2026-05-30,2026-05-27
+OP-00109,PRJ-0044,Requirement,Resolve ownership gap for cross-team task,Action Owner 10,P3,Resolved,2026-03-29,2026-05-08,2026-05-10
+OP-00110,PRJ-0070,Vendor,Clean sample data for SIT scenario,Action Owner 13,P3,In Progress,2026-03-14,2026-05-05,
+OP-00111,PRJ-0058,Security,Close security review comments,Action Owner 05,P1,Resolved,2026-03-27,2026-05-02,2026-04-25
+OP-00112,PRJ-0024,Data,Confirm interface mapping and test window,Action Owner 01,P2,In Progress,2026-05-12,2026-06-09,
+OP-00113,PRJ-0035,Budget,Prepare key user training material,Action Owner 10,P4,Open,2026-01-28,2026-02-18,
+OP-00114,PRJ-0048,Training,Confirm go-live readiness checklist,Action Owner 05,P1,Resolved,2026-05-11,2026-06-12,2026-06-22
+OP-00115,PRJ-0003,Infra,Prepare key user training material,Action Owner 11,P4,Open,2026-02-15,2026-03-11,
+OP-00116,PRJ-0037,Requirement,Follow up vendor delivery dependency,Action Owner 03,P3,Resolved,2026-02-10,2026-03-06,2026-03-06
+OP-00117,PRJ-0004,Infra,Confirm interface mapping and test window,Action Owner 01,P1,Resolved,2026-02-23,2026-03-29,2026-04-12
+OP-00118,PRJ-0071,Training,Update project weekly status evidence,Action Owner 09,P2,In Progress,2026-01-27,2026-02-11,
+OP-00119,PRJ-0086,Requirement,Close security review comments,Action Owner 14,P4,Resolved,2026-04-30,2026-05-13,2026-05-09
+OP-00120,PRJ-0019,Data,Clean sample data for SIT scenario,Action Owner 17,P3,Resolved,2026-02-10,2026-03-03,2026-02-26
+OP-00121,PRJ-0009,UAT,Confirm interface mapping and test window,Action Owner 19,P2,Closed,2026-02-08,2026-03-16,2026-03-14
+OP-00122,PRJ-0060,Requirement,Follow up vendor delivery dependency,Action Owner 02,P1,In Progress,2026-03-24,2026-05-15,
+OP-00123,PRJ-0030,Training,Update project weekly status evidence,Action Owner 24,P2,Closed,2026-04-28,2026-05-27,2026-05-21
+OP-00124,PRJ-0034,Security,Complete UAT defect retest and sign-off,Action Owner 03,P4,Open,2026-03-23,2026-04-17,
+OP-00125,PRJ-0026,Training,Clarify requirement scope and acceptance criteria,Action Owner 13,P1,Resolved,2026-02-24,2026-04-02,2026-04-02
+OP-00126,PRJ-0036,Training,Clean sample data for SIT scenario,Action Owner 01,P2,Resolved,2026-05-24,2026-06-16,2026-06-11
+OP-00127,PRJ-0053,Go-Live,Follow up vendor delivery dependency,Action Owner 15,P2,In Progress,2026-03-17,2026-04-09,
+OP-00128,PRJ-0053,Vendor,Prepare infrastructure readiness checklist,Action Owner 01,P3,Resolved,2026-05-31,2026-07-24,2026-08-03
+OP-00129,PRJ-0075,Requirement,Close security review comments,Action Owner 01,P3,In Progress,2026-01-31,2026-02-19,
+OP-00130,PRJ-0076,Budget,Clean sample data for SIT scenario,Action Owner 02,P4,Open,2026-04-13,2026-04-24,
+OP-00131,PRJ-0073,Training,Validate budget change impact,Action Owner 23,P2,Open,2026-04-06,2026-04-16,
+OP-00132,PRJ-0026,Infra,Resolve ownership gap for cross-team task,Action Owner 13,P1,Open,2026-05-22,2026-07-13,
+OP-00133,PRJ-0039,UAT,Close security review comments,Action Owner 13,P1,Resolved,2026-02-09,2026-03-13,2026-03-15
+OP-00134,PRJ-0041,Vendor,Prepare infrastructure readiness checklist,Action Owner 19,P1,Open,2026-04-16,2026-05-19,
+OP-00135,PRJ-0056,Budget,Confirm interface mapping and test window,Action Owner 18,P3,Open,2026-03-05,2026-03-16,
+OP-00136,PRJ-0045,Interface,Confirm interface mapping and test window,Action Owner 06,P2,Open,2026-03-19,2026-04-21,
+OP-00137,PRJ-0031,Vendor,Close security review comments,Action Owner 13,P2,Closed,2026-02-04,2026-02-22,2026-02-17
+OP-00138,PRJ-0052,Infra,Clarify requirement scope and acceptance criteria,Action Owner 13,P4,Open,2026-02-06,2026-03-26,
+OP-00139,PRJ-0036,Infra,Confirm interface mapping and test window,Action Owner 01,P4,In Progress,2026-03-29,2026-04-09,
+OP-00140,PRJ-0032,Interface,Confirm go-live readiness checklist,Action Owner 19,P2,Open,2026-03-22,2026-04-04,
+OP-00141,PRJ-0084,Data,Prepare infrastructure readiness checklist,Action Owner 03,P2,Closed,2026-02-13,2026-02-19,2026-03-04
+OP-00142,PRJ-0005,Budget,Update project weekly status evidence,Action Owner 13,P1,Closed,2026-02-25,2026-03-04,2026-03-15
+OP-00143,PRJ-0005,Infra,Complete UAT defect retest and sign-off,Action Owner 09,P2,Resolved,2026-02-01,2026-03-02,2026-03-01
+OP-00144,PRJ-0013,UAT,Clean sample data for SIT scenario,Action Owner 14,P3,Resolved,2026-03-04,2026-03-11,2026-03-24
+OP-00145,PRJ-0081,Vendor,Resolve ownership gap for cross-team task,Action Owner 17,P1,Open,2026-02-09,2026-02-19,
+OP-00146,PRJ-0053,Data,Close security review comments,Action Owner 19,P2,Resolved,2026-01-29,2026-02-27,2026-03-09
+OP-00147,PRJ-0065,Go-Live,Follow up vendor delivery dependency,Action Owner 01,P1,Open,2026-04-17,2026-05-16,
+OP-00148,PRJ-0081,Vendor,Prepare infrastructure readiness checklist,Action Owner 04,P3,In Progress,2026-02-08,2026-03-15,
+OP-00149,PRJ-0054,Requirement,Follow up vendor delivery dependency,Action Owner 19,P3,In Progress,2026-03-27,2026-04-18,
+OP-00150,PRJ-0024,Security,Confirm go-live readiness checklist,Action Owner 01,P3,Open,2026-04-25,2026-05-11,
+OP-00151,PRJ-0090,Training,Complete UAT defect retest and sign-off,Action Owner 06,P4,Closed,2026-03-02,2026-04-12,2026-04-20
+OP-00152,PRJ-0088,Requirement,Prepare key user training material,Action Owner 16,P3,Open,2026-02-03,2026-02-13,
+OP-00153,PRJ-0001,Infra,Close security review comments,Action Owner 02,P1,Open,2026-04-19,2026-06-02,
+OP-00154,PRJ-0012,Training,Close security review comments,Action Owner 03,P2,Resolved,2026-03-03,2026-04-14,2026-04-10
+OP-00155,PRJ-0054,Infra,Prepare infrastructure readiness checklist,Action Owner 24,P2,Open,2026-05-06,2026-06-17,
+OP-00156,PRJ-0065,Training,Update project weekly status evidence,Action Owner 20,P3,Open,2026-05-29,2026-07-14,
+OP-00157,PRJ-0080,UAT,Update project weekly status evidence,Action Owner 23,P2,In Progress,2026-03-23,2026-05-09,
+OP-00158,PRJ-0041,Budget,Confirm go-live readiness checklist,Action Owner 02,P4,Resolved,2026-02-26,2026-03-14,2026-03-25
+OP-00159,PRJ-0037,Data,Prepare infrastructure readiness checklist,Action Owner 11,P3,Open,2026-04-16,2026-05-30,
+OP-00160,PRJ-0040,Security,Clean sample data for SIT scenario,Action Owner 01,P2,Closed,2026-03-26,2026-04-22,2026-04-17
+OP-00161,PRJ-0008,Requirement,Clarify requirement scope and acceptance criteria,Action Owner 13,P2,Resolved,2026-03-19,2026-04-08,2026-04-04
+OP-00162,PRJ-0073,Security,Prepare key user training material,Action Owner 13,P3,Closed,2026-05-12,2026-05-27,2026-06-01
+OP-00163,PRJ-0052,Vendor,Prepare infrastructure readiness checklist,Action Owner 15,P3,Closed,2026-05-27,2026-07-21,2026-08-04
+OP-00164,PRJ-0038,Interface,Confirm interface mapping and test window,Action Owner 11,P2,Open,2026-02-02,2026-02-25,
+OP-00165,PRJ-0088,Security,Confirm go-live readiness checklist,Action Owner 20,P3,Resolved,2026-05-01,2026-05-16,2026-05-11
+OP-00166,PRJ-0057,Infra,Clarify requirement scope and acceptance criteria,Action Owner 04,P2,Closed,2026-02-01,2026-03-05,2026-03-11
+OP-00167,PRJ-0005,Training,Complete UAT defect retest and sign-off,Action Owner 22,P3,In Progress,2026-03-18,2026-04-04,
+OP-00168,PRJ-0050,Training,Clean sample data for SIT scenario,Action Owner 05,P2,Open,2026-04-11,2026-05-01,
+OP-00169,PRJ-0028,Go-Live,Clean sample data for SIT scenario,Action Owner 07,P2,In Progress,2026-04-27,2026-05-02,
+OP-00170,PRJ-0050,Interface,Clean sample data for SIT scenario,Action Owner 04,P2,Open,2026-01-31,2026-02-18,
+OP-00171,PRJ-0078,Interface,Resolve ownership gap for cross-team task,Action Owner 18,P3,In Progress,2026-05-06,2026-06-10,
+OP-00172,PRJ-0024,Requirement,Complete UAT defect retest and sign-off,Action Owner 15,P2,Closed,2026-03-13,2026-04-10,2026-04-17
+OP-00173,PRJ-0051,Interface,Confirm interface mapping and test window,Action Owner 22,P3,Closed,2026-04-02,2026-04-21,2026-04-18
+OP-00174,PRJ-0085,Budget,Prepare key user training material,Action Owner 14,P3,In Progress,2026-05-10,2026-07-02,
+OP-00175,PRJ-0038,Requirement,Prepare key user training material,Action Owner 19,P2,Open,2026-03-26,2026-04-30,
+OP-00176,PRJ-0018,Vendor,Follow up vendor delivery dependency,Action Owner 05,P3,Closed,2026-03-03,2026-03-15,2026-03-13
+OP-00177,PRJ-0022,Infra,Confirm go-live readiness checklist,Action Owner 09,P3,Closed,2026-05-13,2026-05-23,2026-06-05
+OP-00178,PRJ-0047,Security,Complete UAT defect retest and sign-off,Action Owner 17,P2,In Progress,2026-02-11,2026-02-21,
+OP-00179,PRJ-0054,Interface,Validate budget change impact,Action Owner 05,P3,Resolved,2026-01-28,2026-03-24,2026-03-30
+OP-00180,PRJ-0076,UAT,Prepare key user training material,Action Owner 12,P1,In Progress,2026-02-19,2026-03-02,
+OP-00181,PRJ-0057,Requirement,Prepare infrastructure readiness checklist,Action Owner 09,P3,Resolved,2026-04-02,2026-05-01,2026-05-09
+OP-00182,PRJ-0035,Budget,Close security review comments,Action Owner 23,P3,Resolved,2026-03-02,2026-04-15,2026-04-09
+OP-00183,PRJ-0025,Security,Clarify requirement scope and acceptance criteria,Action Owner 11,P2,In Progress,2026-02-06,2026-03-30,
+OP-00184,PRJ-0031,Interface,Follow up vendor delivery dependency,Action Owner 05,P4,Closed,2026-04-14,2026-05-06,2026-05-20
+OP-00185,PRJ-0038,Go-Live,Resolve ownership gap for cross-team task,Action Owner 03,P2,Closed,2026-05-18,2026-07-11,2026-07-17
+OP-00186,PRJ-0012,Training,Close security review comments,Action Owner 02,P2,Closed,2026-05-18,2026-06-05,2026-06-13
+OP-00187,PRJ-0064,Infra,Prepare key user training material,Action Owner 19,P3,Open,2026-03-06,2026-03-15,
+OP-00188,PRJ-0015,Vendor,Clarify requirement scope and acceptance criteria,Action Owner 15,P2,Closed,2026-03-10,2026-03-27,2026-03-21
+OP-00189,PRJ-0026,Data,Prepare key user training material,Action Owner 13,P2,Open,2026-04-27,2026-06-16,
+OP-00190,PRJ-0064,Infra,Clean sample data for SIT scenario,Action Owner 19,P3,In Progress,2026-02-01,2026-02-21,
+OP-00191,PRJ-0015,Interface,Complete UAT defect retest and sign-off,Action Owner 01,P2,Closed,2026-04-23,2026-05-08,2026-05-23
+OP-00192,PRJ-0013,Vendor,Resolve ownership gap for cross-team task,Action Owner 08,P3,Closed,2026-02-06,2026-02-21,2026-02-20
+OP-00193,PRJ-0070,Requirement,Clean sample data for SIT scenario,Action Owner 05,P1,In Progress,2026-04-03,2026-05-19,
+OP-00194,PRJ-0089,UAT,Update project weekly status evidence,Action Owner 23,P4,Open,2026-01-27,2026-02-15,
+OP-00195,PRJ-0052,Data,Complete UAT defect retest and sign-off,Action Owner 22,P3,Closed,2026-05-13,2026-06-11,2026-06-10
+OP-00196,PRJ-0038,Security,Prepare key user training material,Action Owner 21,P3,Open,2026-05-06,2026-06-17,
+OP-00197,PRJ-0050,UAT,Resolve ownership gap for cross-team task,Action Owner 11,P1,Open,2026-04-11,2026-05-29,
+OP-00198,PRJ-0056,Vendor,Prepare infrastructure readiness checklist,Action Owner 17,P4,Resolved,2026-04-01,2026-05-17,2026-05-19
+OP-00199,PRJ-0056,Infra,Update project weekly status evidence,Action Owner 01,P2,In Progress,2026-02-08,2026-03-23,
+OP-00200,PRJ-0005,Go-Live,Update project weekly status evidence,Action Owner 19,P2,Closed,2026-04-10,2026-05-01,2026-04-25
+OP-00201,PRJ-0029,Data,Resolve ownership gap for cross-team task,Action Owner 12,P3,Resolved,2026-04-22,2026-06-12,2026-06-25
+OP-00202,PRJ-0035,UAT,Confirm interface mapping and test window,Action Owner 16,P4,Closed,2026-04-11,2026-04-26,2026-04-24
+OP-00203,PRJ-0066,Security,Resolve ownership gap for cross-team task,Action Owner 03,P3,Resolved,2026-04-01,2026-05-22,2026-05-20
+OP-00204,PRJ-0085,Security,Complete UAT defect retest and sign-off,Action Owner 19,P2,Resolved,2026-04-25,2026-05-14,2026-05-17
+OP-00205,PRJ-0041,Go-Live,Confirm go-live readiness checklist,Action Owner 20,P4,In Progress,2026-05-23,2026-06-04,
+OP-00206,PRJ-0037,Budget,Prepare key user training material,Action Owner 10,P4,In Progress,2026-05-25,2026-06-11,
+OP-00207,PRJ-0055,Budget,Confirm go-live readiness checklist,Action Owner 15,P2,Open,2026-02-07,2026-02-21,
+OP-00208,PRJ-0074,Security,Resolve ownership gap for cross-team task,Action Owner 06,P1,Open,2026-04-15,2026-06-04,
+OP-00209,PRJ-0032,Infra,Confirm go-live readiness checklist,Action Owner 06,P2,In Progress,2026-02-08,2026-02-13,
+OP-00210,PRJ-0060,Budget,Clean sample data for SIT scenario,Action Owner 13,P3,Resolved,2026-02-16,2026-03-01,2026-03-06
+OP-00211,PRJ-0003,Requirement,Close security review comments,Action Owner 17,P2,Open,2026-02-03,2026-03-14,
+OP-00212,PRJ-0029,Vendor,Update project weekly status evidence,Action Owner 12,P3,Open,2026-01-29,2026-03-18,
+OP-00213,PRJ-0089,Infra,Confirm interface mapping and test window,Action Owner 02,P3,In Progress,2026-02-27,2026-03-10,
+OP-00214,PRJ-0015,Budget,Resolve ownership gap for cross-team task,Action Owner 05,P3,Resolved,2026-04-09,2026-05-13,2026-05-16
+OP-00215,PRJ-0074,Requirement,Follow up vendor delivery dependency,Action Owner 08,P2,Resolved,2026-05-30,2026-06-26,2026-07-01
+OP-00216,PRJ-0068,Interface,Close security review comments,Action Owner 23,P3,Open,2026-03-20,2026-05-10,
+OP-00217,PRJ-0020,Requirement,Confirm go-live readiness checklist,Action Owner 02,P3,Open,2026-05-01,2026-06-15,
+OP-00218,PRJ-0056,Interface,Prepare key user training material,Action Owner 09,P2,Resolved,2026-01-30,2026-02-07,2026-02-12
+OP-00219,PRJ-0010,Budget,Resolve ownership gap for cross-team task,Action Owner 04,P3,Resolved,2026-03-05,2026-03-23,2026-03-25
+OP-00220,PRJ-0038,Training,Update project weekly status evidence,Action Owner 20,P1,Resolved,2026-04-04,2026-05-18,2026-05-14
+OP-00221,PRJ-0061,Vendor,Complete UAT defect retest and sign-off,Action Owner 17,P3,Resolved,2026-04-07,2026-04-19,2026-05-01
+OP-00222,PRJ-0050,Training,Clean sample data for SIT scenario,Action Owner 07,P2,In Progress,2026-04-26,2026-06-15,
+OP-00223,PRJ-0079,Interface,Confirm go-live readiness checklist,Action Owner 22,P3,Open,2026-04-19,2026-05-09,
+OP-00224,PRJ-0053,UAT,Resolve ownership gap for cross-team task,Action Owner 08,P1,Resolved,2026-03-04,2026-03-14,2026-03-10
+OP-00225,PRJ-0076,Infra,Clarify requirement scope and acceptance criteria,Action Owner 10,P1,In Progress,2026-04-10,2026-05-01,
+OP-00226,PRJ-0009,Requirement,Prepare infrastructure readiness checklist,Action Owner 22,P1,Resolved,2026-04-15,2026-05-17,2026-05-11
+OP-00227,PRJ-0088,Interface,Close security review comments,Action Owner 11,P4,Closed,2026-04-19,2026-05-16,2026-05-17
+OP-00228,PRJ-0037,Budget,Update project weekly status evidence,Action Owner 16,P3,In Progress,2026-02-23,2026-03-25,
+OP-00229,PRJ-0089,Infra,Confirm interface mapping and test window,Action Owner 14,P3,Open,2026-03-08,2026-03-20,
+OP-00230,PRJ-0057,Requirement,Resolve ownership gap for cross-team task,Action Owner 24,P3,Resolved,2026-05-17,2026-06-02,2026-06-14
+OP-00231,PRJ-0067,Requirement,Confirm interface mapping and test window,Action Owner 09,P2,Open,2026-05-28,2026-07-03,
+OP-00232,PRJ-0032,Go-Live,Follow up vendor delivery dependency,Action Owner 22,P3,Closed,2026-01-28,2026-03-19,2026-03-30
+OP-00233,PRJ-0087,Budget,Prepare infrastructure readiness checklist,Action Owner 18,P2,Resolved,2026-02-18,2026-03-22,2026-03-26
+OP-00234,PRJ-0028,Data,Prepare infrastructure readiness checklist,Action Owner 03,P3,Closed,2026-01-27,2026-03-14,2026-03-22
+OP-00235,PRJ-0088,Training,Follow up vendor delivery dependency,Action Owner 18,P2,In Progress,2026-04-17,2026-05-07,
+OP-00236,PRJ-0061,Go-Live,Clean sample data for SIT scenario,Action Owner 03,P3,Open,2026-05-08,2026-05-28,
+OP-00237,PRJ-0044,Requirement,Confirm interface mapping and test window,Action Owner 13,P3,Open,2026-05-19,2026-06-13,
+OP-00238,PRJ-0055,Go-Live,Confirm go-live readiness checklist,Action Owner 21,P4,In Progress,2026-02-03,2026-03-15,
+OP-00239,PRJ-0031,Requirement,Follow up vendor delivery dependency,Action Owner 15,P4,Resolved,2026-03-18,2026-05-03,2026-05-07
+OP-00240,PRJ-0005,Interface,Resolve ownership gap for cross-team task,Action Owner 08,P3,Resolved,2026-05-26,2026-07-15,2026-07-11
+OP-00241,PRJ-0002,Training,Prepare key user training material,Action Owner 12,P4,Closed,2026-04-22,2026-05-19,2026-05-21
+OP-00242,PRJ-0055,Budget,Confirm interface mapping and test window,Action Owner 09,P4,In Progress,2026-02-05,2026-02-20,
+OP-00243,PRJ-0047,Vendor,Update project weekly status evidence,Action Owner 11,P2,Closed,2026-03-14,2026-03-26,2026-04-02
+OP-00244,PRJ-0056,Interface,Clean sample data for SIT scenario,Action Owner 15,P4,Closed,2026-05-11,2026-05-18,2026-05-29
+OP-00245,PRJ-0070,Training,Validate budget change impact,Action Owner 19,P3,Open,2026-02-28,2026-04-05,
+OP-00246,PRJ-0057,Infra,Confirm interface mapping and test window,Action Owner 13,P3,In Progress,2026-03-11,2026-04-29,
+OP-00247,PRJ-0010,Vendor,Complete UAT defect retest and sign-off,Action Owner 13,P3,In Progress,2026-06-03,2026-07-02,
+OP-00248,PRJ-0074,Training,Complete UAT defect retest and sign-off,Action Owner 23,P1,Resolved,2026-04-10,2026-05-13,2026-05-25
+OP-00249,PRJ-0032,Security,Resolve ownership gap for cross-team task,Action Owner 05,P3,Open,2026-03-21,2026-04-07,
+OP-00250,PRJ-0065,Security,Prepare key user training material,Action Owner 16,P2,Resolved,2026-06-02,2026-07-11,2026-07-07
+OP-00251,PRJ-0009,Budget,Prepare infrastructure readiness checklist,Action Owner 02,P3,Resolved,2026-04-08,2026-05-10,2026-05-03
+OP-00252,PRJ-0029,UAT,Prepare infrastructure readiness checklist,Action Owner 02,P2,Resolved,2026-03-17,2026-04-08,2026-04-10
+OP-00253,PRJ-0062,Data,Confirm interface mapping and test window,Action Owner 20,P2,In Progress,2026-03-18,2026-05-10,
+OP-00254,PRJ-0021,UAT,Update project weekly status evidence,Action Owner 22,P3,In Progress,2026-05-04,2026-05-24,
+OP-00255,PRJ-0025,Security,Prepare key user training material,Action Owner 02,P3,In Progress,2026-05-02,2026-05-31,
+OP-00256,PRJ-0007,Vendor,Resolve ownership gap for cross-team task,Action Owner 23,P3,Resolved,2026-03-30,2026-04-16,2026-04-23
+OP-00257,PRJ-0053,Infra,Resolve ownership gap for cross-team task,Action Owner 03,P2,Resolved,2026-03-16,2026-05-09,2026-05-16
+OP-00258,PRJ-0052,Budget,Complete UAT defect retest and sign-off,Action Owner 18,P2,In Progress,2026-03-10,2026-05-01,
+OP-00259,PRJ-0008,Security,Clean sample data for SIT scenario,Action Owner 23,P2,In Progress,2026-02-27,2026-03-14,
+OP-00260,PRJ-0080,Go-Live,Resolve ownership gap for cross-team task,Action Owner 10,P3,Closed,2026-02-04,2026-02-18,2026-03-03
