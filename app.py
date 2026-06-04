@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import date
+from html import escape
 
 import pandas as pd
 import plotly.express as px
@@ -18,7 +19,7 @@ from src.utils import DATA_DIR, ensure_directories, format_currency
 
 st.set_page_config(
     page_title="Digital PMO Cockpit",
-    page_icon="PMO",
+    page_icon="📌",
     layout="wide",
 )
 
@@ -51,6 +52,79 @@ def inject_styles() -> None:
             margin: 0.6rem 0 1.2rem;
             color: #1f2937;
         }
+        .workflow-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 0.4rem 0 1.1rem;
+        }
+        .workflow-step {
+            border: 1px solid #e5e8ee;
+            border-radius: 8px;
+            background: #ffffff;
+            padding: 0.85rem 0.9rem;
+            min-height: 118px;
+        }
+        .workflow-step strong {
+            display: block;
+            color: #1f5f82;
+            margin-bottom: 0.35rem;
+        }
+        .workflow-step span {
+            color: #475467;
+            font-size: 0.9rem;
+        }
+        .kanban-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 0.4rem 0 1.2rem;
+        }
+        .kanban-column {
+            border: 1px solid #E5E8EE;
+            border-radius: 8px;
+            background: #F8FAFC;
+            padding: 0.75rem;
+            min-height: 320px;
+        }
+        .kanban-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #17324D;
+            font-weight: 750;
+            margin-bottom: 0.65rem;
+        }
+        .kanban-count {
+            background: #EAF1F8;
+            color: #1F5F82;
+            border-radius: 999px;
+            padding: 0.1rem 0.55rem;
+            font-size: 0.78rem;
+        }
+        .op-card {
+            border: 1px solid #E5E8EE;
+            border-left: 4px solid #2A6F97;
+            border-radius: 8px;
+            background: #FFFFFF;
+            padding: 0.65rem 0.7rem;
+            margin-bottom: 0.55rem;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        }
+        .op-card.p1 {border-left-color: #D92D20;}
+        .op-card.p2 {border-left-color: #F79009;}
+        .op-card strong {
+            display: block;
+            color: #111827;
+            font-size: 0.86rem;
+            margin-bottom: 0.25rem;
+        }
+        .op-card span {
+            display: block;
+            color: #667085;
+            font-size: 0.78rem;
+            line-height: 1.35;
+        }
         div[data-testid="stMetric"] {
             background: #ffffff;
             border: 1px solid #e5e8ee;
@@ -61,6 +135,10 @@ def inject_styles() -> None:
         div[data-testid="stMetricLabel"] p {font-size: 0.86rem;}
         div[data-testid="stMetricValue"] {font-size: 1.45rem;}
         .small-note {color: #667085; font-size: 0.9rem;}
+        @media (max-width: 900px) {
+            .workflow-grid {grid-template-columns: 1fr;}
+            .kanban-grid {grid-template-columns: 1fr;}
+        }
         </style>
         """,
         unsafe_allow_html=True,
@@ -147,6 +225,66 @@ def render_kpis(kpis: dict[str, float | int]) -> None:
     second_row[3].metric("Average Completion Rate", f"{float(kpis['Average Completion Rate']):.1f}%")
 
 
+def render_weekly_workflow() -> None:
+    """Render the PMO weekly meeting workflow narrative."""
+    st.subheader("PMO Weekly Meeting Workflow")
+    st.markdown(
+        """
+        <div class="workflow-grid">
+            <div class="workflow-step"><strong>Pre-meeting<br>Risk Scan</strong><span>周会前扫描延期、Blocked、审批异常和 P1/P2 Open Point。</span></div>
+            <div class="workflow-step"><strong>Portfolio<br>Review</strong><span>按 entity、business domain、IT PM 和 risk level 复盘项目组合。</span></div>
+            <div class="workflow-step"><strong>Open Point<br>Follow-up</strong><span>跟踪 owner、priority、due date 和状态流。</span></div>
+            <div class="workflow-step"><strong>Decision<br>Log</strong><span>沉淀风险原因、下周 action、负责人和截止日期。</span></div>
+            <div class="workflow-step"><strong>Weekly Report<br>Export</strong><span>周会后导出 PMO Report、Weekly Summary 和 Open Point CSV。</span></div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def render_executive_summary(
+    kpis: dict[str, float | int],
+    projects: pd.DataFrame,
+    open_points: pd.DataFrame,
+    milestones: pd.DataFrame,
+    high_risk_projects: pd.DataFrame,
+) -> None:
+    """Render the weekly PMO executive summary and focus list."""
+    blocked_projects = 0
+    if "blocked_reason" in projects.columns and not projects.empty:
+        blocked_projects = int(projects["blocked_reason"].fillna("").astype(str).str.strip().ne("").sum())
+
+    active_open_points = open_points.copy()
+    if "status" in active_open_points.columns:
+        active_open_points = active_open_points[
+            ~active_open_points["status"].astype(str).str.lower().isin(["resolved", "closed"])
+        ]
+    p1_p2_open_points = 0
+    if "priority" in active_open_points.columns and not active_open_points.empty:
+        p1_p2_open_points = int(active_open_points["priority"].isin(["P1", "P2"]).sum())
+
+    delayed_milestones = int(milestones["status"].eq("Delayed").sum()) if not milestones.empty and "status" in milestones else 0
+    pending_bbp_uat = 0
+    if not projects.empty:
+        pending_bbp_uat = int(
+            projects["pre_bbp_status"].ne("Approved").sum()
+            + projects["uat_status"].ne("Approved").sum()
+        )
+
+    st.subheader("This Week Executive Summary")
+    summary_cols = st.columns(5)
+    summary_cols[0].metric("High Risk Projects", f"{int(kpis['High Risk Projects']):,}")
+    summary_cols[1].metric("Delayed Milestones", f"{delayed_milestones:,}")
+    summary_cols[2].metric("Blocked Projects", f"{blocked_projects:,}")
+    summary_cols[3].metric("Pending BBP / UAT", f"{pending_bbp_uat:,}")
+    summary_cols[4].metric("P1/P2 Open Points", f"{p1_p2_open_points:,}")
+
+    focus_list = build_meeting_risk_table(high_risk_projects).head(8)
+    if not focus_list.empty:
+        st.caption("Weekly Focus List: 用于周会前快速定位本周需要管理层关注的项目。")
+        st.dataframe(focus_list, width="stretch", hide_index=True, height=260)
+
+
 def render_charts(summary_tables: dict[str, pd.DataFrame]) -> None:
     """Render dashboard chart sections."""
     left, right = st.columns(2)
@@ -189,6 +327,121 @@ def render_detail_tables(summary_tables: dict[str, pd.DataFrame]) -> None:
             st.dataframe(summary_tables[key], width="stretch", height=440)
 
 
+def build_meeting_risk_table(projects: pd.DataFrame) -> pd.DataFrame:
+    """Build a PMO meeting-material table with risk reason and action fields."""
+    rows = []
+    for row in projects.itertuples(index=False):
+        reasons = []
+        if getattr(row, "schedule_risk", "") == "DELAYED":
+            reasons.append("Schedule delayed")
+        blocked_reason = str(getattr(row, "blocked_reason", "") or "").strip()
+        if blocked_reason:
+            reasons.append(f"Blocked: {blocked_reason}")
+        if getattr(row, "bbp_risk", "") == "BBP_NOT_APPROVED":
+            reasons.append("BBP not approved")
+        if getattr(row, "uat_risk", "") == "UAT_NOT_APPROVED":
+            reasons.append("UAT not approved")
+        if getattr(row, "go_live_risk", "") == "GO_LIVE_DELAYED":
+            reasons.append("Go-Live delayed")
+        if int(getattr(row, "p1_open_points_count", 0)) > 0:
+            reasons.append(f"P1 open points: {getattr(row, 'p1_open_points_count')}")
+        if int(getattr(row, "p2_open_points_count", 0)) > 0:
+            reasons.append(f"P2 open points: {getattr(row, 'p2_open_points_count')}")
+
+        rows.append(
+            {
+                "Project": getattr(row, "project_name", ""),
+                "Phase": getattr(row, "current_phase", ""),
+                "Risk Level": getattr(row, "calculated_risk_level", ""),
+                "Risk Reason": "; ".join(reasons) if reasons else "Monitor",
+                "Owner": getattr(row, "it_pm", ""),
+                "Next Action": getattr(row, "next_action", ""),
+                "Due Date": getattr(row, "planned_end", ""),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def render_open_point_board(open_points: pd.DataFrame) -> None:
+    """Render a lightweight Open Point board by workflow status."""
+    st.subheader("Open Point Board")
+    statuses = ["Open", "In Progress", "Resolved", "Closed"]
+    board_columns = st.columns(4)
+
+    for column_container, status in zip(board_columns, statuses, strict=True):
+        status_rows = open_points[open_points["status"].astype(str).eq(status)].copy() if not open_points.empty else open_points
+        status_rows = status_rows.sort_values(["priority", "due_date"], ascending=[True, True]).head(5)
+        status_count = len(open_points[open_points["status"].astype(str).eq(status)]) if not open_points.empty else 0
+
+        with column_container:
+            st.markdown(
+                f'<div class="kanban-title">{status}<span class="kanban-count">{status_count}</span></div>',
+                unsafe_allow_html=True,
+            )
+            if status_rows.empty:
+                st.markdown('<div class="op-card"><span>No open points in this status.</span></div>', unsafe_allow_html=True)
+            for point in status_rows.itertuples(index=False):
+                priority = str(getattr(point, "priority", ""))
+                priority_class = "p1" if priority == "P1" else "p2" if priority == "P2" else ""
+                st.markdown(
+                    (
+                        f'<div class="op-card {priority_class}">'
+                        f'<strong>{escape(str(getattr(point, "project_name", "-")))}</strong>'
+                        f'<span>{escape(priority)} | Owner: {escape(str(getattr(point, "owner", "-")))}</span>'
+                        f'<span>Due: {escape(str(getattr(point, "due_date", "-")))}</span>'
+                        f'<span>{escape(str(getattr(point, "description", "-")))[:120]}</span>'
+                        "</div>"
+                    ),
+                    unsafe_allow_html=True,
+                )
+
+
+def render_milestone_timeline(milestones: pd.DataFrame, projects: pd.DataFrame) -> None:
+    """Render a Gantt-like milestone timeline for PMO meeting review."""
+    st.subheader("Milestone Timeline")
+    if milestones.empty:
+        st.info("Milestone Timeline: 当前筛选范围内暂无数据。")
+        return
+
+    selected_projects = (
+        projects.sort_values(["calculated_risk_level", "planned_end"], ascending=[True, True])
+        .head(10)["project_id"]
+        .astype(str)
+        .tolist()
+        if not projects.empty
+        else []
+    )
+    timeline = milestones[milestones["project_id"].astype(str).isin(selected_projects)].copy()
+    if timeline.empty:
+        timeline = milestones.head(80).copy()
+
+    timeline["planned_date"] = pd.to_datetime(timeline["planned_date"], errors="coerce")
+    timeline["end_date"] = timeline["planned_date"] + pd.Timedelta(days=4)
+    timeline["milestone_label"] = timeline["project_id"].astype(str) + " | " + timeline["milestone_name"].astype(str)
+    timeline = timeline.dropna(subset=["planned_date"]).sort_values("planned_date").head(80)
+    if timeline.empty:
+        st.info("Milestone Timeline: 当前筛选范围内暂无可渲染日期。")
+        return
+
+    fig = px.timeline(
+        timeline,
+        x_start="planned_date",
+        x_end="end_date",
+        y="milestone_label",
+        color="status",
+        title="RFP / BBP / SIT / UAT / Go-Live / Hypercare Timeline",
+        color_discrete_map={
+            "Delayed": "#E76F51",
+            "In Progress": "#E9C46A",
+            "Completed": "#2A9D8F",
+            "Not Started": "#6C757D",
+        },
+    )
+    fig.update_yaxes(autorange="reversed")
+    fig.update_layout(height=520, margin=dict(l=10, r=10, t=55, b=10), plot_bgcolor="white", paper_bgcolor="white")
+    st.plotly_chart(fig, width="stretch")
+
+
 def main() -> None:
     """Run the Streamlit dashboard."""
     ensure_sample_files()
@@ -196,7 +449,7 @@ def main() -> None:
 
     st.title("Digital PMO Cockpit")
     st.markdown('<div class="subtitle">企业 IT 项目组合管理驾驶舱</div>', unsafe_allow_html=True)
-    st.caption("APP Weekly Meeting & Project Portfolio Automation Demo")
+    st.caption("PMO Weekly Meeting Automation | Portfolio | Milestone | Risk | Open Point | Status Summary")
 
     with st.sidebar:
         st.header("数据上传")
@@ -236,23 +489,39 @@ def main() -> None:
     st.markdown(
         """
         <div class="intro-box">
-        本项目使用模拟项目台账、里程碑和 open point 数据，复现企业 IT PMO 周度项目状态收集、
-        风险跟踪和周报摘要生成流程。不包含任何真实公司数据。
+        本项目使用模拟项目台账、里程碑和 Open Point 数据，复现 PMO 周会前后的轻量工作流：
+        周会前汇总项目状态并识别风险，周会中按 entity、business domain、IT PM 和 risk level 复盘，
+        周会后导出 PMO Report、Weekly Summary 和 Open Point 归档。不包含任何真实公司数据。
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    st.subheader("Portfolio KPI")
+    render_weekly_workflow()
+    render_executive_summary(
+        kpis,
+        filtered_projects,
+        filtered_open_points,
+        filtered_milestones,
+        summary_tables["high_risk_projects"],
+    )
+
+    st.subheader("Risk Review Table")
+    st.dataframe(build_meeting_risk_table(summary_tables["high_risk_projects"]), width="stretch", hide_index=True, height=420)
+
+    render_open_point_board(summary_tables["open_point_list"])
+    render_milestone_timeline(filtered_milestones, filtered_projects)
+
+    st.subheader("Portfolio Dashboard")
     render_kpis(kpis)
 
     st.subheader("Portfolio Analytics")
     render_charts(summary_tables)
 
-    st.subheader("Project & Open Point Details")
+    st.subheader("Project Status Archive")
     render_detail_tables(summary_tables)
 
-    st.subheader("下载区")
+    st.subheader("Report Export Center")
     excel_report = generate_excel_report(
         summary_tables["project_portfolio"],
         summary_tables["open_point_list"],
